@@ -1,0 +1,12 @@
+{
+  "name": "reviresco-skizze",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reviresco Center – interaktive Webseiten-Skizze (OnePager mit Terminbuchungs-Wizard)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
